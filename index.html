@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>RAMISARIVELO LAFATRA n°52</title>
+</head>
+<body>
+    <div class="container">
+        <div class="left-side">
+            <div class="profil">
+                <div class="img">
+                    <img src="cv.jpg" alt="CV">
+                </div>
+                <h2><span id="nom"></span><br><span>Etudiant ESIIA 2</span></h2>
+            </div>
+            <script>
+                //annimation JS nom
+                const nom = document.getElementById('nom');
+                let text="Lafatra RAMISARIVELO";
+                let i=0;
+                //anoratra
+                function ecrire(){
+                    if(i< text.length){
+                        nom.textContent+= text[i];
+                        i++;
+                        setTimeout(ecrire,120);
+                    }
+                }
+            ecrire();    
+            </script>
+            <div class="contact">
+                <h3 class="title">Mes contacts</h3>
+                <ul>
+                    <li>
+                        <span class="icon">📞</span>
+                        <span class="text">+261 34 12 697 98</span>
+                    </li>
+                    <li>
+                        <span class="icon">💌</span>
+                        <span class="text">principalxgod@gmail.com</span>
+                    </li>
+                    <li>
+                        <span class="icon">🔗</span>
+                        <span class="text">www.linkedIn.com/lafatraram</span>
+                    </li>
+                    <li>
+                        <span class="icon">📍</span>
+                        <span class="text">ANTANANARIVO,Analamahitsy II 45bis</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="etude">
+                <h3 class="title">FORMATIONS</h3>
+                <ul>
+                    <li>
+                        <h4>2024-2026</h4>
+                        <h5>Deuxième année ESIIA</h5>
+                        <h5>ISPM Atsobolo</h5>
+                    </li>
+                    <li>
+                        <h4>2023-2024</h4>
+                        <h5>Niveau UPPER ANGLAIS</h5>
+                        <h5>ENGLISH TUTORING OF MADAGASCAR</h5>
+                    </li>
+                    <li>
+                        <h4>2021-2022</h4>
+                        <h5>Baccalauréat ÉLECTRONIQUES NUMERIQUES</h5>
+                        <h5>LTP Alarobia</h5>
+                    </li>
+                    <li>
+                        <h4>2020-2021</h4>
+                        <h5>Brevet d'Étude Professionelles</h5>
+                        <h5>LTP Alarobia</h5>
+                    </li>
+                </ul>
+            </div>
+            <div class="langue">
+                <h3 class="title">LANGUES</h3>
+                <ul>
+                    <li>
+                        <span class="text">Français</span>
+                        <span class="percent">
+                            <div style="width:95%;"></div>
+
+                        </span>
+                    </li>
+                    <li>
+                        <span class="text">Anglais</span>
+                        <span class="percent">
+                            <div style="width:80%;"></div>
+                        </span>
+                    </li>  <li>
+                        <span class="text">Espagnol</span>
+                        <span class="percent">
+                            <div style="width:60%;"></div>
+                        </span>
+                    </li>
+                </ul>
+
+            </div>
+        </div>     
+        <div class="right-side">
+            <div class="about">
+                <h2 class="title2">PROFIL PROFESSIONNEL</h2>
+                <p>Etudiant en deuxième année de Licence en Informatique et Électroniques à l'ISPM ,dans le parcours Électroniques Système Informatique et Intelligence Artificielle.</p><P>Passionné par l'Électroniques et la Robotique, je m'interesse particulièrement au systèmes embarqués,à la programation et aux robots intelligents.</p><p>Curieux,créatif et determiné,je dévellope mes connaissances à travers des projets académiques et un apprentissage autonome.Je souhaite mettre en  pratique mes compétences,acquérir de nouvelles expériences et contribuer à la réalisation de projets innovants en électroniques et robotique.
+                </p>
+                <p>Créatif et doté d'un esprit d'initiative.Je suis autonome avec un sens de responssabilités.Motivé ,curieux avec un esprit d'équipe ,je m'adapte facilement.</p>
+                <br><br><br>
+                <hr>
+                <h2 class="title2">PROJET PROFESSIONNEL</h2>
+                <div class="box">
+                <div class="projet">
+                    <h5>Septembre 2026</h5>
+                    <h5>Orange MADAGASCAR</h5>
+                </div>
+                <div class="text2">
+                    <h4>Robot Operating System</h4>
+                    <p1>Stage de robotique (arduino, découpe et impression 3D ou maquette).</p>
+                </div>
+            </div>
+            <div class="box">
+                <div class="projet">
+                    <h5>Septembre 2026</h5>
+                    <h5>ISPM ATSOBOLO</h5>
+                </div>
+                <div class="text">
+                    <h4>Systéme De Percéption d'obstacle A Distance</h4>
+                    <p1>Projet 2.0 examen première annnée. </p>
+                </div>
+            </div>  
+        <div class="box">
+             <div class="projet">
+                 <h5>Avril 2026</h5>
+                  <h5>ISPM ATSOBOLO</h5>
+              </div>
+            <div class="text">
+                 <h4>Systéme De Percéption d'obstacle A Distance</h4>
+                <p1>Projet 1.0 examen première annnée. </p>
+            </div>
+        </div>
+        </div>
+        <hr>
+        <div class="skills">
+            <h2 class="title2">COMPETENCES PERSONNELES</h2>
+            <div class="box">
+                <h4>MSI HARDWARE</h4>
+                <div class="percent">
+                    <div style="width: 85%;"></div>
+                </div>
+            </div>
+            <div class="box">
+                <h4>Langage C </h4>
+                <div class="percent">
+                    <div style="width: 60%;"></div>
+                </div>
+            </div>         
+           <div class="box">
+                <h4>HTML,CSS,Javascript</h4>
+                <div class="percent">
+                    <div style="width: 70%;"></div>
+                </div>
+            </div>    
+              <div class="box">
+                <h4>JAVA,php,PYTHON</h4>
+                <div class="percent">
+                    <div style="width: 50%;"></div>
+                </div>
+            </div>
+            <br><br>
+            <hr>
+            <div class="interest">
+                <h2 class="title2">CENTRE D'INTERÊT</h2>
+                <ul>
+                    <li>🎮Jeux vidéo</li>
+                    <li>🏀Sport</li>
+                    <li>🎵Musique</li>
+                    <li>📸Photographie</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+<script>
+    const barres=document.querySelectorAll('.percent div');
+    barres.forEach(barre=>{
+        const vraieLargeur=barre.style.width;
+        barre.dataset.largeur=vraieLargeur;
+        barre.style.width='0%';
+    });
+    const observer=new IntersectionObserver((entiers)=>{
+        entiers.forEach(entry=>{
+            const barre=entry.target;
+            if(entry.isIntersecting){
+                //vrai largeur
+                barre.style.width=barre.dataset.largeur;  
+            }
+            else{
+                barre.style.width='0%';
+            }
+        })
+    })
+    //surveille les barres
+    barres.forEach(barre=>observer.observe(barre));
+</script>
+</body>
+</html>
